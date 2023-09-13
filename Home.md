@@ -1,12 +1,12 @@
 Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarrollo del proyecto y las correcciones necesarias.
 
 ### Sprints
-- Sprint 1
+- [Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Resultados-sprint-backlog-1)
 - Sprint 2
 
 ### Hitos
-- Hito 1
-- Hito 2
+- [Hito 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Hito-1)
+- [Hito 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Hito-2)
 
 ### Páginas relevantes
 
