@@ -14,5 +14,5 @@ Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarr
 - Actores relevantes
 - Diagrama de contexto
 - Modelo de dominio
-- Requisitos funcionales y extrafuncionales
+- [Requisitos funcionales y extrafuncionales](/Requisitos-funcionales-y-extrafuncionales)
 - [Riesgos](/Riesgos)
