@@ -10,9 +10,9 @@ Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarr
 
 ### Páginas relevantes
 
-- Objetivos del proyecto
-- Actores relevantes
-- Diagrama de contexto
-- Modelo de dominio
-- [Requisitos funcionales y extrafuncionales](/Requisitos-funcionales-y-extrafuncionales)
-- [Riesgos](/Riesgos)
+- [Objetivos del proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Objetivos-del-proyecto)
+- [Actores relevantes](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Actores-relevantes)
+- [Diagrama de contexto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Diagrama-de-contexto)
+- [Modelo de dominio](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Modelo-de-dominio)
+- [Requisitos funcionales y extrafuncionales](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Riesgos-funcionales-y-extrafuncionales)
+- [Riesgos](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Riesgos)
