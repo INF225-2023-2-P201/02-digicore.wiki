@@ -1,2 +1,6 @@
-* Actores relevantes [link](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Actores-relevantes)
+* [Actores relevantes](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Actores-relevantes)
 * [Diagrama de contexto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Diagrama-de-contexto)
+* [Modelo de dominio](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Modelo-de-dominio)
+* [Objetivos del proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Objetivos-del-proyecto)
+* [Requisitos funcionales y extrafuncionales](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Requisitos-funcionales-y-extrafuncionales)
+* [Riesgos](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Riesgos)
