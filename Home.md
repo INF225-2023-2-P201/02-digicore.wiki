@@ -6,7 +6,7 @@ Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarr
 
 ### Hitos
 - Hito 1
-- Hito 2(Hito 2)
+- Hito 2
 
 ### Páginas relevantes
 
