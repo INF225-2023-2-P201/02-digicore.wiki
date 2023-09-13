@@ -59,4 +59,5 @@ Tarea 3 Definir la estructura de reglas de interpretación de las intenciones:
    estrategias crearemos un EBNF para indicar un prototipo de las intenciones que podría ingresar el usuario del software.  
 
 Tarea 4 Definir lenguaje a utilizar para realizar testing:
+
    Hemos decidido utilizar Python como el lenguaje principal para realizar el testing en el proyecto. 
