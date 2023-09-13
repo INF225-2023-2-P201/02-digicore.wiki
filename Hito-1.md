@@ -1,2 +1,2 @@
--[Actores relevantes ](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Actores-relevantes)
--[Diagrama de contexto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Diagrama-de-contexto)
+* Actores relevantes [link](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Actores-relevantes)
+* [Diagrama de contexto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Diagrama-de-contexto)
