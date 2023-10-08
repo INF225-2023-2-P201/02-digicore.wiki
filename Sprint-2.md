@@ -1,0 +1,31 @@
+## Backlog
+
+### HU2:
+1. Integrar las estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto en el archivo de Ejemplo_Tokenizacion.py - Martin Moraga, Sebastián Salgado - 10.
+
+### HU 3:
+1. Definir lenguaje donde se programará la interfaz - Sebastián Salgado, Florencia Ramírez - 3.
+2. Diseño UI para definir una estructura - Francisca Romero, Diego Acevedo - 6.
+3. Iniciar un frontend básico - Rodrigo Ramírez, Florencia Ramírez - 8.
+
+_El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dificultad._
+
+
+## Resultados
+
+### HU2:
+
+**Tarea 1: Integrar las estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto en el archivo de Ejemplo_Tokenizacion.py**
+
+### HU3:
+
+**Tarea 1: Definir lenguaje donde se programará la interfaz**
+
+- Se utilizara Django para el backend y React para el frontend, esto debido a la experiencia que se tiene con Python y React por parte del equipo, además, Django y React están diseñados para trabajar bien en conjunto. Django puede proporcionar una API RESTful que React puede consumir fácilmente.
+- También, hay bibliotecas y herramientas específicas para integrar React con Django.
+
+**Tarea 2: Diseño UI para definir una estructura**
+
+**Tarea 3: Iniciar un frontend básico**
+
+- Se incluyó una Branch en el repositorio del proyecto, llamada ***django_react_mysql***, la cual contiene el levantamiento de la app, frontend y backend del proyecto.
