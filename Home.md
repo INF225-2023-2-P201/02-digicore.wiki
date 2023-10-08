@@ -2,9 +2,9 @@ Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarr
 
 ## Sprints
 
-- [Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
-- [Sprint 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
-- [Sprint 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
+- [Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-1)
+- [Sprint 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-1)
+- [Sprint 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-1)
 
 ## Hitos
 
@@ -20,7 +20,7 @@ Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarr
 ### Hito 2
 
 - Se realizaron las correcciones en los puntos del Hito 1.
-- [Resultados Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
+- [Resultados Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-1#resultados)
 - [Sprint Backlog 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-2#backlog)
 
 ### Hito 3
