@@ -20,12 +20,11 @@ _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dif
 ### HU3:
 
 **Tarea 1: Definir lenguaje donde se programará la interfaz**
-
 - Se utilizara Django para el backend y React para el frontend, esto debido a la experiencia que se tiene con Python y React por parte del equipo, además, Django y React están diseñados para trabajar bien en conjunto. Django puede proporcionar una API RESTful que React puede consumir fácilmente.
 - También, hay bibliotecas y herramientas específicas para integrar React con Django.
 
 **Tarea 2: Diseño UI para definir una estructura**
+- Se utilizó miro para hacer un [prototipo](https://miro.com/welcomeonboard/MUlSN1V4T3dRdWVFUTg5N1k1bDNFYVZIWVdLWlg4MHRZZ2RiTlhOWk9xckxjVE15QVZDRlQ2S2VsWlVLVW8xRXwzNDU4NzY0NTI0ODI1ODc4ODcxfDI=?share_link_id=638892439992) de como será el frontend.
 
 **Tarea 3: Iniciar un frontend básico**
-
-- Se incluyó una Branch en el repositorio del proyecto, llamada ***django_react_mysql***, la cual contiene el levantamiento de la app, frontend y backend del proyecto.
+- Se incluyó una Branch en el repositorio del proyecto, llamada [django_react_mysql](https://github.com/INF225-2023-2-P201/02-digicore/tree/django_react_mysql), la cual contiene el levantamiento de la app, frontend y backend del proyecto.
