@@ -27,4 +27,4 @@ Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarr
 
 - Se realizaron las correcciones en los puntos del Hito 2.
 - [Resultados Sprint 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-2#resultados)
-- [Sprint Backlog 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki)
+- [Sprint Backlog 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-3#backlog)
