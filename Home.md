@@ -1,16 +1,14 @@
 Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarrollo del proyecto y las correcciones necesarias.
 
-### Sprints
-- [Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Resultados-sprint-backlog-1)
-- [Sprint 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Resultados-sprint-backlog-2)
-- Sprint 3
+## Sprints
 
-### Hitos
-- [Hito 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Hito-1)
-- [Hito 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Hito-2)
-- [Hito 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Hito-3)
+- [Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
+- [Sprint 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
+- [Sprint 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
 
-### Páginas relevantes
+## Hitos
+
+### Hito 1
 
 - [Objetivos del proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Objetivos-del-proyecto)
 - [Actores relevantes](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Actores-relevantes)
@@ -18,3 +16,15 @@ Esta es la Wiki de **DigiCore**, donde se documentarán los avances en el desarr
 - [Modelo de dominio](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Modelo-de-dominio)
 - [Requisitos funcionales y extrafuncionales](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Requisitos-funcionales-y-extrafuncionales#requisitos-funcionales)
 - [Riesgos](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Riesgos)
+
+### Hito 2
+
+- Se realizaron las correcciones en los puntos del Hito 1.
+- [Resultados Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-Backlog-1)
+- [Sprint Backlog 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-2#backlog)
+
+### Hito 3
+
+- Se realizaron las correcciones en los puntos del Hito 2.
+- [Resultados Sprint 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-2#resultados)
+- [Sprint Backlog 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki)
