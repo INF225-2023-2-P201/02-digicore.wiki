@@ -19,9 +19,7 @@ _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dif
 
 **Tarea 1: Integrar las estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto en el archivo de Ejemplo_Tokenizacion.py**
 
-- Debido a la complejidad de esta tarea, se decidió enfocar los esfuerzos en levantar la app y por tanto esta tarea solo trabajarla en forma teorica y llevarla al siguiente sprint. De acuerdo a lo que pudimos investigar sobre la teoría que respalda la integración de estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto, pudimos notar que esta se basa en la idea fundamental de la "Comprensión Semántica y Contextual del Lenguaje Natural". Esta teoría postula que para interpretar las intenciones del usuario expresadas en lenguaje natural, el sistema debe realizar dos tareas clave:
-
-En el contexto de nuestro proyecto, la teoría que respalda la integración de estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto se basa en la idea fundamental de "Comprensión Semántica y Contextual del Lenguaje Natural". Esta teoría postula que para interpretar las intenciones del usuario expresadas en lenguaje natural, el sistema debe realizar dos tareas clave:
+Debido a la complejidad de esta tarea, se decidió enfocar los esfuerzos en levantar la app y por tanto esta tarea solo trabajarla en forma teorica y llevarla al siguiente sprint. De acuerdo a lo que pudimos investigar sobre la teoría que respalda la integración de estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto, pudimos notar que esta se basa en la idea fundamental de la "Comprensión Semántica y Contextual del Lenguaje Natural". Esta teoría postula que para interpretar las intenciones del usuario expresadas en lenguaje natural, el sistema debe realizar dos tareas clave:
 
 1. Identificación de Palabras Clave:
 
@@ -31,9 +29,10 @@ En el contexto de nuestro proyecto, la teoría que respalda la integración de e
 
 2. Análisis Gramatical y Contextual:
 
-* Estructuras Gramaticales: Las reglas gramaticales y las estructuras de las oraciones proporcionan pistas sobre cómo las palabras clave están relacionadas entre sí y cómo se deben interpretar en el contexto de la solicitud del usuario.
-Construcción del Significado: La comprensión del significado real se construye al analizar cómo las palabras clave y las estructuras gramaticales interactúan en la oración. Esto implica entender las relaciones semánticas y lógicas entre las palabras clave.
-Integración de Estrategias:
+* * Estructuras Gramaticales: Las reglas gramaticales y las estructuras de las oraciones proporcionan pistas sobre cómo las palabras clave están relacionadas entre sí y cómo se deben interpretar en el contexto de la solicitud del usuario.
+
+* * Construcción del Significado: La comprensión del significado real se construye al analizar cómo las palabras clave y las estructuras gramaticales interactúan en la oración. Esto implica entender las relaciones semánticas y lógicas entre las palabras clave.
+
 
 ### HU3:
 
