@@ -23,15 +23,15 @@ Debido a la complejidad de esta tarea, se decidió enfocar los esfuerzos en leva
 
 1. Identificación de Palabras Clave:
 
-* * Palabras Clave Significativas: Las palabras clave específicas relacionadas con las configuraciones de red actúan como señales semánticas. Identificar estas palabras clave dentro del texto del usuario es esencial para entender las áreas específicas de interés.
+* Palabras Clave Significativas: Las palabras clave específicas relacionadas con las configuraciones de red actúan como señales semánticas. Identificar estas palabras clave dentro del texto del usuario es esencial para entender las áreas específicas de interés.
 
-* * Relevancia Contextual: La relevancia de estas palabras clave depende del contexto en el que aparecen. Por ejemplo, la palabra "configuración" puede tener diferentes significados dependiendo de las palabras que la rodean.
+* Relevancia Contextual: La relevancia de estas palabras clave depende del contexto en el que aparecen. Por ejemplo, la palabra "configuración" puede tener diferentes significados dependiendo de las palabras que la rodean.
 
 2. Análisis Gramatical y Contextual:
 
-* * Estructuras Gramaticales: Las reglas gramaticales y las estructuras de las oraciones proporcionan pistas sobre cómo las palabras clave están relacionadas entre sí y cómo se deben interpretar en el contexto de la solicitud del usuario.
+* Estructuras Gramaticales: Las reglas gramaticales y las estructuras de las oraciones proporcionan pistas sobre cómo las palabras clave están relacionadas entre sí y cómo se deben interpretar en el contexto de la solicitud del usuario.
 
-* * Construcción del Significado: La comprensión del significado real se construye al analizar cómo las palabras clave y las estructuras gramaticales interactúan en la oración. Esto implica entender las relaciones semánticas y lógicas entre las palabras clave.
+* Construcción del Significado: La comprensión del significado real se construye al analizar cómo las palabras clave y las estructuras gramaticales interactúan en la oración. Esto implica entender las relaciones semánticas y lógicas entre las palabras clave.
 
 
 ### HU3:
