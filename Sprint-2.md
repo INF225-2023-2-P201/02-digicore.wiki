@@ -23,7 +23,7 @@ Debido a la complejidad de esta tarea, se decidió enfocar los esfuerzos en leva
 
 1. Identificación de Palabras Clave:
 
-> - Palabras Clave Significativas: Las palabras clave específicas relacionadas con las configuraciones de red actúan como señales semánticas. Identificar estas palabras clave dentro del texto del usuario es esencial para entender las áreas específicas de interés.
+- Palabras Clave Significativas: Las palabras clave específicas relacionadas con las configuraciones de red actúan como señales semánticas. Identificar estas palabras clave dentro del texto del usuario es esencial para entender las áreas específicas de interés.
 
 > - Relevancia Contextual: La relevancia de estas palabras clave depende del contexto en el que aparecen. Por ejemplo, la palabra "configuración" puede tener diferentes significados dependiendo de las palabras que la rodean.
 
