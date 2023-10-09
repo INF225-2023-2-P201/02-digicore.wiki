@@ -29,13 +29,11 @@ En el contexto de nuestro proyecto, la teoría que respalda la integración de e
 
 * * Relevancia Contextual: La relevancia de estas palabras clave depende del contexto en el que aparecen. Por ejemplo, la palabra "configuración" puede tener diferentes significados dependiendo de las palabras que la rodean.
 
-1. Análisis Gramatical y Contextual:
+2. Análisis Gramatical y Contextual:
 
 * Estructuras Gramaticales: Las reglas gramaticales y las estructuras de las oraciones proporcionan pistas sobre cómo las palabras clave están relacionadas entre sí y cómo se deben interpretar en el contexto de la solicitud del usuario.
 Construcción del Significado: La comprensión del significado real se construye al analizar cómo las palabras clave y las estructuras gramaticales interactúan en la oración. Esto implica entender las relaciones semánticas y lógicas entre las palabras clave.
 Integración de Estrategias:
-
-
 
 ### HU3:
 
