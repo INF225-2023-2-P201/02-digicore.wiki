@@ -17,22 +17,29 @@ _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dif
 
 **Tarea 1: Integrar las estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto en el archivo de Ejemplo_Tokenizacion.py**
 
-**Tarea 1: Integrar las estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto en el archivo de Ejemplo_Tokenizacion.py**
-
-Debido a la complejidad de esta tarea, se decidió enfocar los esfuerzos en levantar la app y por tanto esta tarea solo trabajarla en forma teorica y llevarla al siguiente sprint. De acuerdo a lo que pudimos investigar sobre la teoría que respalda la integración de estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto, pudimos notar que esta se basa en la idea fundamental de la "Comprensión Semántica y Contextual del Lenguaje Natural". Esta teoría postula que para interpretar las intenciones del usuario expresadas en lenguaje natural, el sistema debe realizar dos tareas clave:
+Debido a la complejidad de esta tarea, se decidió enfocar los esfuerzos en levantar la app y por tanto esta tarea solo trabajarla en forma teórica y llevarla al siguiente sprint. De acuerdo a lo que pudimos investigar sobre la teoría que respalda la integración de estrategias de coincidencia de palabras clave y el uso de gramáticas de contexto, pudimos notar que esta se basa en la idea fundamental de la "Comprensión Semántica y Contextual del Lenguaje Natural". Esta teoría postula que para interpretar las intenciones del usuario expresadas en lenguaje natural, el sistema debe realizar tres tareas clave:
 
 1. Identificación de Palabras Clave:
 
-- Palabras Clave Significativas: Las palabras clave específicas relacionadas con las configuraciones de red actúan como señales semánticas. Identificar estas palabras clave dentro del texto del usuario es esencial para entender las áreas específicas de interés.
+> - Palabras Clave Significativas: Las palabras clave específicas relacionadas con las configuraciones de red actúan como señales semánticas, además, se debe identificar estas palabras clave dentro del texto del usuario es esencial para entender las áreas específicas de interés.
 
-> - Relevancia Contextual: La relevancia de estas palabras clave depende del contexto en el que aparecen. Por ejemplo, la palabra "configuración" puede tener diferentes significados dependiendo de las palabras que la rodean.
+> - Relevancia Contextual: La relevancia de estas palabras clave depende del contexto en el que aparecen, por ejemplo, la palabra "configuración" puede tener diferentes significados dependiendo de las palabras que la rodean.
 
 2. Análisis Gramatical y Contextual:
 
-* Estructuras Gramaticales: Las reglas gramaticales y las estructuras de las oraciones proporcionan pistas sobre cómo las palabras clave están relacionadas entre sí y cómo se deben interpretar en el contexto de la solicitud del usuario.
+> - Estructuras Gramaticales: Las reglas gramaticales y las estructuras de las oraciones proporcionan pistas sobre cómo las palabras clave están relacionadas entre sí y cómo se deben interpretar en el contexto de la solicitud del usuario.
 
-* Construcción del Significado: La comprensión del significado real se construye al analizar cómo las palabras clave y las estructuras gramaticales interactúan en la oración. Esto implica entender las relaciones semánticas y lógicas entre las palabras clave.
+> - Construcción del Significado: La comprensión del significado real se construye al analizar cómo las palabras clave y las estructuras gramaticales interactúan en la oración. Esto implica entender las relaciones semánticas y lógicas entre las palabras clave.
 
+3. Integración de Estrategias de coincidencia:
+
+> - Coincidencia de Palabras Clave: Identificar y capturar las palabras clave específicas relacionadas con las configuraciones de red proporciona un punto de partida para la interpretación.
+
+> - Análisis Gramatical: Utilizar las etiquetas gramaticales para entender la estructura de las oraciones, esto incluye identificar los verbos, sustantivos, adjetivos, etc., y además, entender cómo se relacionan entre sí.
+
+> - Contexto Semántico: La integración de las palabras clave y las estructuras gramaticales se realiza dentro del contexto semántico de la solicitud. Esto implica comprender el significado global de la oración en relación con las configuraciones de red.
+
+En conclusión, la integración efectiva de estas estrategias permitirá al sistema interpretar las intenciones del usuario expresadas en lenguaje natural. Esto incluye entender qué configuraciones específicas de red se solicitan y cómo deben ser implementadas en función del contexto semántico y gramatical de la solicitud.
 
 ### HU3:
 
