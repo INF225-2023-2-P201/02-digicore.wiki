@@ -34,5 +34,5 @@ Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desa
 
 - Se realizaron las correcciones en los puntos del Hito 3.
 - [Resultados Sprint 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-3#resultados)
-- [Producto Mínimo Viable](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Producto-Minimo-Viable)
+- [Producto Mínimo Viable](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Producto-M%C3%ADnimo-Viable)
 - [Sprint Backlog 4](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-4#backlog)
