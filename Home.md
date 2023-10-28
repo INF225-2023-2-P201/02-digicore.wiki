@@ -5,6 +5,7 @@ Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desa
 - [Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-1)
 - [Sprint 2](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-2)
 - [Sprint 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-3)
+- [Sprint 4](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-4)
 
 ## Hitos
 
