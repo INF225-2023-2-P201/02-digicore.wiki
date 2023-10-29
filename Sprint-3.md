@@ -7,11 +7,6 @@
 
 _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dificultad._
 
-
-## Resultados
-
-### HU2:
-
 ## Resultados
 
 ### Tarea 1: Identificar las palabras claves significativas y almacenarlas
