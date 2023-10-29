@@ -1,4 +1,4 @@
-##Descripción del proyecto
+## Descripción del proyecto
 El proyecto ha completado tres historias de usuario funcionales: HU1, HU3 y HU5. Estas historias se enfocaron en la capacidad de expresar intenciones en lenguaje natural y procesarlas sin traducción (HU1), desarrollar una interfaz de usuario para visualizar las instrucciones (HU3) y almacenar las configuraciones de red derivadas de la traducción de dichas instrucciones (HU5). Respecto a la traducción de las intenciones procesadas (HU2) y las pruebas de escenario de conexión (HU1), se llevarán a cabo en los próximos sprints del proyecto.
 
 ## HU completadas
