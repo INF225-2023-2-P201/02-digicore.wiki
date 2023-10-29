@@ -8,3 +8,5 @@
 4. Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa - -
 
 _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dificultad._
+
+## Resultados
