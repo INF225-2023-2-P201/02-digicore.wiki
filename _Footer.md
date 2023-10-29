@@ -1,0 +1,2 @@
+#Tarea 1: Identificar las palabras claves significativas y almacenarlas
+En un cominenzo decidimos realizarlo con la libreria nltk de python, sin embargo debido a tokenizacion incorrectas, averiguando encontramos que la tokeinizacion no siempre se hacia de manera correcta con el lenguaje español, por esta razon decidimos utilizar expresiones regulares y definir la gramatica ascociada a la expresion regular con la libreria regex de python.
