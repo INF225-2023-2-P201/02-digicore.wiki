@@ -21,7 +21,7 @@ Se utilizó Django y React para la implementación de esta interfaz, dado que tr
 
 ### HU5: Almacenamiento de configuraciones de red
 
-Para guardar estas configuraciones de red se usó una base de datos
+Para guardar estas configuraciones de red se usó una base de datos, que luego también será usada para guardar las configuraciones de red.
 
 - Descripción: Como Administrador de Sistemas, quiero poder guardar una configuración de red, para así utilizarla nuevamente a futuro.
 - Condición de aceptación: Dado un Administrador de Sistemas, cuando guarde la configuración de red y quiera utilizarla nuevamente, entonces se prodrá buscar esta configuración deseada.
