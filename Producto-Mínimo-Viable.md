@@ -24,3 +24,6 @@ Para guardar estas configuraciones de red se usó una base de datos
 - Condición de aceptación: Dado un Administrador de Sistemas, cuando guarde la configuración de red y quiera utilizarla nuevamente, entonces se prodrá buscar esta configuración deseada.
 
 ## Dificultades generales
+- Notamos que no podemos seguir avanzando en la H2 hasta que se realice la configuración de la red, ya que es necesario saber cuáles puertos fastethernet están libres para crear la VLAN.
+- Será necesario implementar en la base de datos para guardar la configuración de la red, para así saber que puertos están ocupados y desocupados.
+
