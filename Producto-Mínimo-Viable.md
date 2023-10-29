@@ -1,6 +1,6 @@
 ## HU completadas
 
-La evidencia de estos avances se puede ver con el siguiente [video]()
+La evidencia de estos avances se puede ver con el siguiente [video](https://www.youtube.com/watch?v=ydB1_iMT_O4)
 
 ### HU1: Recepción de intenciones del usuario en lenguaje natural
 
