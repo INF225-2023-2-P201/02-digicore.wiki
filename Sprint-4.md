@@ -15,9 +15,7 @@ _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dif
 
 ### Tarea 1: Elegir un Simulador de Redes apropiado para realizar la simulación
 
-
 ### Tarea 2: Investigar sobre como "conectar" Python al Simulador de Redes seleccionado
-Para realizar esto, fuimos consientes que deberíamos limitar las opciones debido a que existen muchas formas de expresar una acción, por lo cual es complejo. la expresión regular asociada esta en el código y se muestra en el video del avance, cabe recalcar que es básica pero funciona, sin embargo esta puede complejizarse agregando sinónimos y/o agregar mas expresiones regulares.
 
 ### Tarea 3: Integrar el simulador seleccionado con el Software que traduce las intenciones del usuario
 
