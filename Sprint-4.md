@@ -29,6 +29,7 @@ La integración exitosa entre el simulador GNS3 y nuestro software de traducció
 #### Testeo 1: Expresión en Lenguaje Natural
 
 Expresión: "Quiero restringir el acceso a Internet para el dispositivo Juan los días jueves y viernes."
+
 Salida Esperada en Lenguaje Cisco
 
 _cisco_
@@ -44,10 +45,12 @@ interface [Interfaz Juan]
 #### Testeo 2: Expresión en Lenguaje Natural
 
 Expresión: "Establecer una conexión segura para el dispositivo Alex con acceso a servidores internos."
+
 Salida Esperada en Lenguaje Cisco
 
 _cisco_
 
+```
 crypto isakmp policy 10
  encr aes
  authentication pre-share
@@ -59,14 +62,17 @@ crypto map SDM_CMAP_1 10 ipsec-isakmp
  set transform-set ESP-AES-SHA 
  match address 101
 access-list 101 permit ip host Alex [Subred Servidores Internos]
+```
 
 #### Testeo 3: Expresión en Lenguaje Natural
 
 Expresión: "Adam debe tener acceso a Internet solo los días lunes y miércoles."
+
 Salida Esperada en Lenguaje Cisco
 
 _cisco_
 
+```
 time-range AccesoInternet
  periodic Monday 00:00 to 23:59
  periodic Wednesday 00:00 to 23:59
@@ -77,3 +83,4 @@ access-list 101 deny tcp host Adam any eq 443
 access-list 101 permit ip any any
 interface [Interfaz Adam] 
   ip access-group 101 in
+```
