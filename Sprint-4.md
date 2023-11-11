@@ -26,61 +26,91 @@ La integración exitosa entre el simulador GNS3 y nuestro software de traducció
 
 ### Tarea 5: Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa
 
-#### Testeo 1: Expresión en Lenguaje Natural
+#### Agregar un nuevo enrutador a la red.
 
-Expresión: "Quiero restringir el acceso a Internet para el dispositivo Juan los días jueves y viernes."
-
-Salida Esperada en Lenguaje Cisco
-
-_cisco_
+Salida Cisco:
 
 ```
-access-list 101 deny tcp host Juan any eq www
-access-list 101 deny tcp host Juan any eq 443
-access-list 101 permit ip any any
-interface [Interfaz Juan] 
-  ip access-group 101 in 
-```
 
-#### Testeo 2: Expresión en Lenguaje Natural
-
-Expresión: "Establecer una conexión segura para el dispositivo Alex con acceso a servidores internos."
-
-Salida Esperada en Lenguaje Cisco
-
-_cisco_
+enable
+configure terminal
+router ospf [Número de Proceso OSPF]
+network [Dirección de Red] [Máscara de Subred] area [Número de Área]
+exit
 
 ```
-crypto isakmp policy 10
- encr aes
- authentication pre-share
- group 2
-crypto isakmp key [Clave] address [IP Servidor]
-crypto ipsec transform-set ESP-AES-SHA esp-aes esp-sha-hmac
-crypto map SDM_CMAP_1 10 ipsec-isakmp 
- set peer [IP Servidor]
- set transform-set ESP-AES-SHA 
- match address 101
-access-list 101 permit ip host Alex [Subred Servidores Internos]
-```
 
-#### Testeo 3: Expresión en Lenguaje Natural
+#### Incluir una impresora en la topología.
 
-Expresión: "Adam debe tener acceso a Internet solo los días lunes y miércoles."
-
-Salida Esperada en Lenguaje Cisco
-
-_cisco_
+Salida Cisco:
 
 ```
-time-range AccesoInternet
- periodic Monday 00:00 to 23:59
- periodic Wednesday 00:00 to 23:59
-access-list 101 permit tcp host Adam any eq www time-range AccesoInternet
-access-list 101 permit tcp host Adam any eq 443 time-range AccesoInternet
-access-list 101 deny tcp host Adam any eq www
-access-list 101 deny tcp host Adam any eq 443
-access-list 101 permit ip any any
-interface [Interfaz Adam] 
-  ip access-group 101 in
+
+enable
+configure terminal
+interface [Tipo y Número de Interfaz]
+description Impresora
+ip address [Dirección IP] [Máscara de Subred]
+exit
+
+```
+
+#### Añadir un servidor de almacenamiento a la red.
+
+Salida Cisco:
+
+```
+
+enable
+configure terminal
+interface [Tipo y Número de Interfaz]
+description Servidor de Almacenamiento
+ip address [Dirección IP] [Máscara de Subred]
+exit
+
+```
+
+#### Cambiar la dirección IP del servidor.
+
+Salida Cisco:
+
+```
+enable
+configure terminal
+interface [Tipo y Número de Interfaz]
+ip address [Nueva Dirección IP] [Máscara de Subred]
+exit
+```
+#### Modificar la máscara de subred en el enrutador.
+
+Salida Cisco:
+
+```
+enable
+configure terminal
+interface [Tipo y Número de Interfaz]
+ip address [Dirección IP] [Nueva Máscara de Subred]
+exit
+```
+
+#### Actualizar la configuración del firewall.
+
+Salida Cisco:
+
+```
+enable
+configure terminal
+access-list [Número de Lista de Acceso] permit/deny [Condición]
+exit
+```
+#### Redirigir el tráfico de esta subred a través de otro enrutador.
+
+Salida Cisco:
+
+```
+enable
+configure terminal
+interface [Tipo y Número de Interfaz]
+ip route [Subred Destino] [Máscara de Subred] [Nueva Puerta de Enlace]
+exit
 ```
