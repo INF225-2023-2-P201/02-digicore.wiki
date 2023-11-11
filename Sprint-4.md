@@ -32,12 +32,13 @@ Expresión: "Quiero restringir el acceso a Internet para el dispositivo Juan los
 Salida Esperada en Lenguaje Cisco
 
 _cisco_
-'''
+
+```
 access-list 101 deny tcp host Juan any eq www
 access-list 101 deny tcp host Juan any eq 443
 access-list 101 permit ip any any
 interface [Interfaz Juan] 
-  ip access-group 101 in '''
+  ip access-group 101 in ```
 
 #### Testeo 2: Expresión en Lenguaje Natural
 
