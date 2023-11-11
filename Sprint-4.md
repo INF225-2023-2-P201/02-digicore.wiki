@@ -10,6 +10,8 @@
 
 _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dificultad._
 
+### Extra:
+Se realizo la historia de usuario 5, debido a que la historia de usuario 2 necesitaba un historial para crear la vista, se creo una base de datos que almacena las configuraciones, para crear dicha vista.
 
 ## Resultados
 
@@ -23,6 +25,8 @@ Tras una exhaustiva investigación sobre la integración de Python con GNS3, hem
 La integración exitosa entre el simulador GNS3 y nuestro software de traducción de intenciones marca un hito significativo en el desarrollo de nuestro proyecto de configuración de redes basado en intenciones, hemos implementado un flujo de comunicación bidireccional entre nuestro software y GNS3, permitiendo que las configuraciones de red generadas a partir de las intenciones del usuario se apliquen directamente en el simulador. Para lograr esto, hemos utilizado la API de GNS3, aprovechando sus capacidades para gestionar y modificar la topología de red de manera dinámica, esta integración nos brinda la capacidad de simular y evaluar en tiempo real las configuraciones de red propuestas por el sistema, lo que facilita la validación y ajuste continuo de nuestras estrategias de traducción de intenciones a acciones específicas en la infraestructura de red simulada.
 
 ### Tarea 4: Generar tablas en la base de datos que almacenen la arquitectura de la Red
+
+Tablas generadas en el código actualizado. Ver la branch activa  del proyecto.
 
 ### Tarea 5: Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa
 
