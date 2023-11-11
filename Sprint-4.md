@@ -26,12 +26,12 @@ La integración exitosa entre el simulador GNS3 y nuestro software de traducció
 
 ### Tarea 5: Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa
 
-## Testeo 1: Expresión en Lenguaje Natural
+#### Testeo 1: Expresión en Lenguaje Natural
 
 Expresión: "Quiero restringir el acceso a Internet para el dispositivo Juan los días jueves y viernes."
 Salida Esperada en Lenguaje Cisco
 
-cisco
+_cisco_
 
 Copy code
 access-list 101 deny tcp host Juan any eq www
@@ -40,12 +40,12 @@ access-list 101 permit ip any any
 interface [Interfaz Juan] 
   ip access-group 101 in
 
-## Testeo 2: Expresión en Lenguaje Natural
+#### Testeo 2: Expresión en Lenguaje Natural
 
 Expresión: "Establecer una conexión segura para el dispositivo Alex con acceso a servidores internos."
 Salida Esperada en Lenguaje Cisco
 
-cisco
+_cisco_
 
 Copy code
 crypto isakmp policy 10
@@ -64,7 +64,7 @@ Testeo 3: Expresión en Lenguaje Natural
 Expresión: "Adam debe tener acceso a Internet solo los días lunes y miércoles."
 Salida Esperada en Lenguaje Cisco
 
-cisco
+_cisco_
 
 Copy code
 time-range AccesoInternet
