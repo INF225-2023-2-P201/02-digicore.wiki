@@ -26,5 +26,57 @@ La integración exitosa entre el simulador GNS3 y nuestro software de traducció
 
 ### Tarea 5: Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa
 
+## Testeo 1: Expresión en Lenguaje Natural
+
+Expresión: "Quiero restringir el acceso a Internet para el dispositivo Juan los días jueves y viernes."
+Salida Esperada en Lenguaje Cisco
+
+cisco
+
+Copy code
+access-list 101 deny tcp host Juan any eq www
+access-list 101 deny tcp host Juan any eq 443
+access-list 101 permit ip any any
+interface [Interfaz Juan] 
+  ip access-group 101 in
+
+## Testeo 2: Expresión en Lenguaje Natural
+
+Expresión: "Establecer una conexión segura para el dispositivo Alex con acceso a servidores internos."
+Salida Esperada en Lenguaje Cisco
+
+cisco
+
+Copy code
+crypto isakmp policy 10
+ encr aes
+ authentication pre-share
+ group 2
+crypto isakmp key [Clave] address [IP Servidor]
+crypto ipsec transform-set ESP-AES-SHA esp-aes esp-sha-hmac
+crypto map SDM_CMAP_1 10 ipsec-isakmp 
+ set peer [IP Servidor]
+ set transform-set ESP-AES-SHA 
+ match address 101
+access-list 101 permit ip host Alex [Subred Servidores Internos]
+Testeo 3: Expresión en Lenguaje Natural
+
+Expresión: "Adam debe tener acceso a Internet solo los días lunes y miércoles."
+Salida Esperada en Lenguaje Cisco
+
+cisco
+
+Copy code
+time-range AccesoInternet
+ periodic Monday 00:00 to 23:59
+ periodic Wednesday 00:00 to 23:59
+access-list 101 permit tcp host Adam any eq www time-range AccesoInternet
+access-list 101 permit tcp host Adam any eq 443 time-range AccesoInternet
+access-list 101 deny tcp host Adam any eq www
+access-list 101 deny tcp host Adam any eq 443
+access-list 101 permit ip any any
+interface [Interfaz Adam] 
+  ip access-group 101 in
+
 ### Extra:
 Se realizo la historia de usuario 5, debido a que la historia de usuario 2 necesitaba un historial para crear la vista, se creo una base de datos que almacena las configuraciones, para crear dicha vista.
