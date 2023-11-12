@@ -17,7 +17,7 @@ Se realizo la historia de usuario 5, debido a que la historia de usuario 2 neces
 ## Resultados
 
 ### Video del avance
-A continuación se muestra un video que garantiza el funcionamiento del programa creado solicitado, sumado a que es una garantia para demostrar el cumplimiento de las tareas del Sprint 4 [video]()
+A continuación se muestra un [video](https://usmcl-my.sharepoint.com/:v:/g/personal/florencia_ramirez_usm_cl/Eb6-sfVeovxFoSOJ2FgZI4EB3BXcP_1JWDen8q7E_NXexg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=cdfoDb) que garantiza el funcionamiento del programa creado solicitado, sumado a que es una garantia para demostrar el cumplimiento de las tareas del Sprint 4.
 
 ### Tarea 1: Elegir un Simulador de Redes apropiado para realizar la simulación
 Después de una cuidadosa evaluación y consideración de las necesidades del proyecto, hemos seleccionado GNS3 como el simulador de redes más adecuado para llevar a cabo las simulaciones requeridas, este simulador se destaca por su versatilidad, capacidad para emular una amplia variedad de dispositivos de red y su interfaz amigable, sumado a su robustez, funcionalidades avanzadas y su capacidad para integrarse de manera efectiva a un software, lo que lo convierte en la elección ideal para nuestro proyecto de configuración de redes basado en intenciones, este nos proporcionará la plataforma necesaria para simular y probar diferentes escenarios de conexión entre dispositivos, permitiéndonos evaluar el impacto en la comunicación y el enrutamiento según las instrucciones del software.
@@ -80,7 +80,7 @@ exit
 
 ```
 
-***Intención del usuario: El nodo [nodo] no puede salir a internet: ***
+***Intención del usuario: El nodo [nodo] no puede salir a internet:***
 
 Salida Cisco:
 
