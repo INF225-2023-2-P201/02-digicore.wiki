@@ -2,12 +2,11 @@
 
 ### HU2:
 
-1.  - Florencia Ramírez, Diego Acevedo - 2
-2.  - Florencia Ramírez, Diego Acevedo - 8
-3. Implementar en el código el algoritmo diseñado en los sprints anteriores - Martin Moraga, Rodrigo Ramírez - 10
-4.  - Sebastian Salgado, Francisca Romero - 3
-5.  - Sebastian Salgado, Francisca Romero - 6
+1. Implementar en el código el algoritmo diseñado en los sprints anteriores - Martin Moraga, Rodrigo Ramírez - 10
+2. Manejo de errores - -
+3. Pruebas de testing - - 
+4. Revisión de casos borde - -
 
-_El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dificultad._
+_El formato seguido fue: tarea a realizar - quienes la realizarán - grado de dificultad._
 
 ## Resultados
