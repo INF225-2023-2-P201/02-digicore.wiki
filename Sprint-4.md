@@ -42,28 +42,28 @@ Salida Cisco:
 
 enable
 configure terminal
-router ospf [Número de Proceso OSPF]
-network [Dirección de Red] [Máscara de Subred] area [Número de Área]
-exit
-
-```
-
-***Intención del usuario: Incluir una impresora en la topología.***
-
-Salida Cisco:
-
-```
-
-enable
-configure terminal
-interface [Tipo y Número de Interfaz]
-description Impresora
+interface [Tipo] [Número]
 ip address [Dirección IP] [Máscara de Subred]
+no shutdown
 exit
 
 ```
 
-***Intención del usuario: Añadir un servidor de almacenamiento a la red.***
+***Intención del usuario: Denegar acceso de [nombre del computador] a internet***
+
+Salida Cisco:
+
+```
+enable
+configure terminal
+access-list 100 deny ip [Dirección IP del Computador] any
+interface [Interfaz de Salida]
+ip access-group 100 out
+exit
+
+```
+
+***Intención del usuario: Crear VLAN [nombre de la VLAN] en el piso [ubicación de la VLAN]:***
 
 Salida Cisco:
 
@@ -71,56 +71,26 @@ Salida Cisco:
 
 enable
 configure terminal
-interface [Tipo y Número de Interfaz]
-description Servidor de Almacenamiento
-ip address [Dirección IP] [Máscara de Subred]
+vlan [ID de VLAN]
+name [Nombre de VLAN]
+exit
+interface [Tipo] [Número]
+switchport mode access
+switchport access vlan [ID de VLAN]
 exit
 
 ```
 
-***Intención del usuario: Cambiar la dirección IP del servidor.***
+***Intención del usuario: El nodo [nodo] no puede salir a internet: ***
 
 Salida Cisco:
 
 ```
 enable
 configure terminal
-interface [Tipo y Número de Interfaz]
-ip address [Nueva Dirección IP] [Máscara de Subred]
+access-list 101 deny ip [Dirección IP del Nodo] any
+interface [Interfaz de Salida]
+ip access-group 101 out
 exit
 ```
 
-***Intención del usuario: Modificar la máscara de subred en el enrutador.***
-
-Salida Cisco:
-
-```
-enable
-configure terminal
-interface [Tipo y Número de Interfaz]
-ip address [Dirección IP] [Nueva Máscara de Subred]
-exit
-```
-
-***Intención del usuario: Actualizar la configuración del firewall.***
-
-Salida Cisco:
-
-```
-enable
-configure terminal
-access-list [Número de Lista de Acceso] permit/deny [Condición]
-exit
-```
-
-***Intención del usuario: Redirigir el tráfico de esta subred a través de otro enrutador.***
-
-Salida Cisco:
-
-```
-enable
-configure terminal
-interface [Tipo y Número de Interfaz]
-ip route [Subred Destino] [Máscara de Subred] [Nueva Puerta de Enlace]
-exit
-```
