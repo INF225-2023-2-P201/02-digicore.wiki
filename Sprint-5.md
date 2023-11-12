@@ -9,3 +9,5 @@
 5.  - Sebastian Salgado, Francisca Romero - 6
 
 _El formato seguido fue: tarea a realizar - quienes la realizaran - grado de dificultad._
+
+## Resultados
