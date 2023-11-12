@@ -30,7 +30,7 @@ La integración exitosa entre el simulador GNS3 y nuestro software de traducció
 
 ### Tarea 4: Generar tablas en la base de datos que almacenen la arquitectura de la Red
 
-Tablas generadas en el código actualizado. Ver la branch activa  del proyecto.
+Tablas generadas en el código actualizado, que se puede visualizar en la [branch activa](https://github.com/INF225-2023-2-P201/02-digicore/tree/django_react_mysql) del proyecto.
 
 ### Tarea 5: Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa
 
