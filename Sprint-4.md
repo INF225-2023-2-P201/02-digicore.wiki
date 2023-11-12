@@ -30,7 +30,7 @@ Tablas generadas en el código actualizado. Ver la branch activa  del proyecto.
 
 ### Tarea 5: Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa
 
-#### Intención del usuario: Agregar un nuevo enrutador a la red.
+***Intención del usuario: Agregar un nuevo enrutador a la red.***
 
 Salida Cisco:
 
@@ -44,7 +44,7 @@ exit
 
 ```
 
-#### Intención del usuario: Incluir una impresora en la topología.
+***Intención del usuario: Incluir una impresora en la topología.***
 
 Salida Cisco:
 
@@ -59,7 +59,7 @@ exit
 
 ```
 
-#### Intención del usuario: Añadir un servidor de almacenamiento a la red.
+***Intención del usuario: Añadir un servidor de almacenamiento a la red.***
 
 Salida Cisco:
 
@@ -74,7 +74,7 @@ exit
 
 ```
 
-#### Intención del usuario: Cambiar la dirección IP del servidor.
+***Intención del usuario: Cambiar la dirección IP del servidor.***
 
 Salida Cisco:
 
@@ -85,7 +85,7 @@ interface [Tipo y Número de Interfaz]
 ip address [Nueva Dirección IP] [Máscara de Subred]
 exit
 ```
-#### Intención del usuario: Modificar la máscara de subred en el enrutador.
+***Intención del usuario: Modificar la máscara de subred en el enrutador.***
 
 Salida Cisco:
 
@@ -97,7 +97,7 @@ ip address [Dirección IP] [Nueva Máscara de Subred]
 exit
 ```
 
-#### Intención del usuario: Actualizar la configuración del firewall.
+***Intención del usuario: Actualizar la configuración del firewall.***
 
 Salida Cisco:
 
@@ -107,7 +107,7 @@ configure terminal
 access-list [Número de Lista de Acceso] permit/deny [Condición]
 exit
 ```
-#### Intención del usuario: Redirigir el tráfico de esta subred a través de otro enrutador.
+***Intención del usuario: Redirigir el tráfico de esta subred a través de otro enrutador.***
 
 Salida Cisco:
 
