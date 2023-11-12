@@ -2,7 +2,7 @@
 
 ### HU2:
 
-1. Implementar en el código el algoritmo diseñado en los sprints anteriores - Martin Moraga, Rodrigo Ramírez - 10
+1. Implementar en el código el algoritmo diseñado en los sprints anteriores - Martin Moraga, Rodrigo Ramírez - 8
 
 ### HU2 - HU4
 
