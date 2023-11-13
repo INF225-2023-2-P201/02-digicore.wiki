@@ -23,8 +23,7 @@ A continuación se muestra un [video](https://usmcl-my.sharepoint.com/:v:/g/pers
 Después de una cuidadosa evaluación y consideración de las necesidades del proyecto, hemos seleccionado GNS3 como el simulador de redes más adecuado para llevar a cabo las simulaciones requeridas, este simulador se destaca por su versatilidad, capacidad para emular una amplia variedad de dispositivos de red y su interfaz amigable, sumado a su robustez, funcionalidades avanzadas y su capacidad para integrarse de manera efectiva a un software, lo que lo convierte en la elección ideal para nuestro proyecto de configuración de redes basado en intenciones, este nos proporcionará la plataforma necesaria para simular y probar diferentes escenarios de conexión entre dispositivos, permitiéndonos evaluar el impacto en la comunicación y el enrutamiento según las instrucciones del software.
 
 ### Tarea 2: Investigar sobre como "conectar" Python al Simulador de Redes seleccionado
-Tras una exhaustiva investigación sobre la integración de Python con GNS3, hemos identificado las herramientas y métodos necesarios para establecer una conexión efectiva entre nuestro software basado en intenciones y el simulador de redes GNS3, la solución seleccionada implica el uso de la API de GNS3, que proporciona una interfaz programática para interactuar con el simulador. Esta API nos permitirá controlar y manipular la topología de red creada en GNS3 directamente desde nuestro entorno de desarrollo en Python. Además, hemos identificado ejemplos y recursos prácticos que servirán como guía para la implementación exitosa de la conexión.
-
+Tras una exhaustiva investigación sobre la integración de Python con GNS3, hemos identificado las herramientas y métodos necesarios para establecer una conexión efectiva entre nuestro software basado en intenciones y el simulador de redes GNS3, la solución seleccionada implica el uso de la API de GNS3, que permite el uso de telnetlib una libreria en python que permite conectarse a un host ya configurado con un usuario y contraseña para automatizar los cambios generados en la red debido a la traduccion.
 ### Tarea 3: Integrar el simulador seleccionado con el Software que traduce las intenciones del usuario
 La integración exitosa entre el simulador GNS3 y nuestro software de traducción de intenciones marca un hito significativo en el desarrollo de nuestro proyecto de configuración de redes basado en intenciones, hemos implementado un flujo de comunicación bidireccional entre nuestro software y GNS3, permitiendo que las configuraciones de red generadas a partir de las intenciones del usuario se apliquen directamente en el simulador. Para lograr esto, hemos utilizado la API de GNS3, aprovechando sus capacidades para gestionar y modificar la topología de red de manera dinámica, esta integración nos brinda la capacidad de simular y evaluar en tiempo real las configuraciones de red propuestas por el sistema, lo que facilita la validación y ajuste continuo de nuestras estrategias de traducción de intenciones a acciones específicas en la infraestructura de red simulada.
 
@@ -33,31 +32,18 @@ Tablas generadas en el código actualizado, que se puede visualizar en la [branc
 
 ### Tarea 5: Establecer y desarrollar testeos para comprobar las traducciones y comprobar si la conexión fue exitosa
 
-***Intención del usuario: Agregar un nuevo enrutador a la red.***
-
-Salida Cisco:
-
-```
-
-enable
-configure terminal
-interface [Tipo] [Número]
-ip address [Dirección IP] [Máscara de Subred]
-no shutdown
-exit
-
-```
-
-***Intención del usuario: Denegar acceso de [nombre del computador] a internet***
+***Intención del usuario: Denegar acceso de [nombre del computador] a internet (En el caso de que sea por primera vez ya que es necesario crear una lista de acceso luego no es necesario.)***
 
 Salida Cisco:
 
 ```
 enable
 configure terminal
-access-list 100 deny ip [Dirección IP del Computador] any
+access-list 101 deny ip [Dirección IP del Computador] host [Direccion del server]
+access-list 101 permit ip any any
 interface [Interfaz de Salida]
-ip access-group 100 out
+ip access-group 101 exit
+exit
 exit
 
 ```
@@ -68,28 +54,14 @@ Salida Cisco:
 
 ```
 
-enable
 configure terminal
-vlan [ID de VLAN]
-name [Nombre de VLAN]
-exit
-interface [Tipo] [Número]
-switchport mode access
-switchport access vlan [ID de VLAN]
-exit
-
-```
-
-***Intención del usuario: El nodo [nodo] no puede salir a internet:***
-
-Salida Cisco:
-
-```
-enable
-configure terminal
-access-list 101 deny ip [Dirección IP del Nodo] any
 interface [Interfaz de Salida]
-ip access-group 101 out
+encapsulation dot1Q 10
+ip address [Dirección IP del Switch] [Mascara]
+description VLAN [Nombre de la vlan]
 exit
+exit
+
 ```
+
 
