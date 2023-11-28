@@ -44,3 +44,15 @@ Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desa
 - Se realizaron las correcciones en los puntos del Hito 4.
 - [Resultados Sprint 4](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-4#resultados)
 - [Sprint Backlog 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#backlog)
+
+### Hito 6
+
+- Se realizaron las correcciones en los puntos del Hito 4.
+- [Retrospectiva del Proyecto]()
+- [Sprint Backlog 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#backlog)
+
+### Hito 7
+
+- Se realizaron las correcciones en los puntos del Hito 4.
+- [Resultados Sprint 4](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-4#resultados)
+- [Sprint Backlog 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#backlog)
