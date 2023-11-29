@@ -2,13 +2,13 @@
 ### DigiCore_API
 #### Endpoints
 ##### Obtener Configuraciones
--URL: /api/
--Método: GET
--Descripción: Obtiene la lista de configuraciones de dispositivos.
--Respuesta Exitosa:
--Código: 200
--Contenido:
-{
+- URL: /api/
+- Método: GET
+- Descripción: Obtiene la lista de configuraciones de dispositivos.
+- Respuesta Exitosa:
+- Código: 200
+- Contenido:
+-- {
   "message": "Success",
   "settings": [
     {
