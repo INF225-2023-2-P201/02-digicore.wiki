@@ -131,6 +131,8 @@ ip dhcp
 ```
 Pdt: En orden debe ser primero el pc1 luego el pc2 ....
 
+## Retrospectiva 
+
 ### ¿Qué se hizo bien durante el desarrollo del proyecto?
 
 - Implementación Exitosa de Scrum: La adopción del framework Scrum facilitó la gestión eficiente del proyecto, se respetaron los sprints y se crearon tareas de manera realista, cosa que contribuyó al éxito en el cumplimiento de los objetivos.
