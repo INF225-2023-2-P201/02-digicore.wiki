@@ -1,7 +1,5 @@
 Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desarrollo del proyecto y las correcciones necesarias.
 
-## Resumen del proyecto
-
 ## Sprints
 
 - [Sprint 1](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-1)
@@ -52,9 +50,9 @@ Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desa
 ### Hito 6
 
 - Se realizaron las correcciones en los puntos del Hito 5.
+- [Resultados Sprint 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#resultados)
 - [Retrospectiva del Proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-6#retrospectiva)
 - [Testings](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-6#testings)
 
 ### Hito 7
 
-- [Resultados Sprint 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#resultados)
