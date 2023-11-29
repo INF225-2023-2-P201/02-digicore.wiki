@@ -39,6 +39,77 @@
 {
   "message": "Success"
 }
+
+### Software utilizado para la red GNS3 V2.2.22: https://github.com/GNS3/gns3-gui/releases?page=4
+
+### Libreria Telnetlib (nativa de python).
+
+#### Configuracion basica para conectar la red a python:
+import telnetlib
+import time
+
+# Dirección IP y puerto telnet del dispositivo en GNS3
+HOST = "Direccion_IPValida"  # dirección IP de tu dispositivo en GNS3
+user123 = "nombre_usuario"
+password123 = "password"
+# TELNET AL HOST x.x.x.x
+tn123 = telnetlib.Telnet(HOST, timeout=10)
+# TELNET CREDENCIALES
+tn123.read_until(b"Username:", timeout=1)
+tn123.write(user123.encode("ascii") + b"\n")
+tn123.read_until(b"Password:", timeout=5)
+tn123.write(password123.encode("ascii") + b"\n")
+# COMANDOS
+#commands = ["Lista de comandos a usar"]
+# Ejecutar comandos de configuración
+for command in commands:
+    tn123.write(command)
+    time.sleep(1)  # Espera breve entre comandos
+tn123.write(b"exit\n")
+# Ver salida
+#print(tn123.read_all().decode("ascii"))
+# Forzar cierre de sesión
+tn123.close()
+
+#### Configuracion del router y los hosts en gns3:
+- Router:
+ena
+conf t
+hostname DigiRouter
+int fa0/0
+  ip address 192.168.1.1 255.255.255.0
+  no sh
+  exit
+int fa0/1
+  ip address 192.168.2.1 255.255.255.0
+  no sh
+  exit
+ip dhcp pool LAN1
+  network 192.168.1.0 255.255.255.0
+  default-router 192.168.1.1
+  dns-server 8.8.8.8
+  exit
+ip dhcp pool LAN2
+  network 192.168.2.0 255.255.255.0
+  default-router 192.168.2.1
+  dns-server 8.8.8.8
+  exit
+line vty 0 4
+  no pass
+  transport input telnet(opcional all)
+  exit
+username baki privilege 15 password 12345
+int fa1/0
+  ip address dhcp
+  no sh
+  exit
+exit
+wr memory
+Pdt: Si por alguna razon funciona pero no tira el output en python volver a repetir la parte de line vty 0 4 etc etc pero con all en ves de telnet.
+- Hosts:
+ip dhcp
+Pdt: En orden debe ser primero el pc1 luego el pc2 ....
+
 ### ¿Qué se hizo bien durante el desarrollo del proyecto?
 
 - Implementación Exitosa de Scrum: La adopción del framework Scrum facilitó la gestión eficiente del proyecto, se respetaron los sprints y se crearon tareas de manera realista, cosa que contribuyó al éxito en el cumplimiento de los objetivos.
