@@ -5,8 +5,7 @@
 - URL: /api/
 - Método: GET
 - Descripción: Obtiene la lista de configuraciones de dispositivos.
-- Respuesta Exitosa:
-- Código: 200
+- Respuesta Exitosa: Código: 200
 - Contenido:
 {
   "message": "Success",
@@ -27,7 +26,19 @@
     }
   ]
 }
-
+##### Crear Configuración
+- URL: /api/
+- Método: POST
+- Descripción: Crea una nueva configuración de dispositivo.
+- Cuerpo de la Solicitud:
+{
+  "input": "Comando de configuración"
+}
+- Respuesta Exitosa: Código: 200
+- Contenido: 
+{
+  "message": "Success"
+}
 ### ¿Qué se hizo bien durante el desarrollo del proyecto?
 
 - Implementación Exitosa de Scrum: La adopción del framework Scrum facilitó la gestión eficiente del proyecto, se respetaron los sprints y se crearon tareas de manera realista, cosa que contribuyó al éxito en el cumplimiento de los objetivos.
