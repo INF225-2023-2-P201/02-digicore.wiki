@@ -43,9 +43,9 @@
   "message": "Success"
 }
 ```
-#### Software utilizado para la red GNS3 V2.2.22: https://github.com/GNS3/gns3-gui/releases?page=4
+### Software utilizado para la red GNS3 V2.2.22: https://github.com/GNS3/gns3-gui/releases?page=4
 
-#### Libreria Telnetlib (nativa de python).
+### Libreria Telnetlib (nativa de python).
 
 ##### Configuracion basica para conectar la red a python:
 ```
