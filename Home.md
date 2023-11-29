@@ -56,3 +56,5 @@ Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desa
 
 ### Hito 7
 
+- [Resumen del Proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-7)
+
