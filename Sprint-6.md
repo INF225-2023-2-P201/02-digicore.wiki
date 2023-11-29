@@ -8,7 +8,7 @@
 - Respuesta Exitosa:
 - Código: 200
 - Contenido:
-- {
+{
   "message": "Success",
   "settings": [
     {
