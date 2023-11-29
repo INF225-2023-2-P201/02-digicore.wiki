@@ -7,6 +7,7 @@
 - Descripción: Obtiene la lista de configuraciones de dispositivos.
 - Respuesta Exitosa: Código: 200
 - Contenido:
+```
 {
   "message": "Success",
   "settings": [
@@ -26,11 +27,13 @@
     }
   ]
 }
+```
 ##### Crear Configuración
 - URL: /api/
 - Método: POST
 - Descripción: Crea una nueva configuración de dispositivo.
 - Cuerpo de la Solicitud:
+```
 {
   "input": "Comando de configuración"
 }
@@ -39,7 +42,7 @@
 {
   "message": "Success"
 }
-
+```
 #### Software utilizado para la red GNS3 V2.2.22: https://github.com/GNS3/gns3-gui/releases?page=4
 
 #### Libreria Telnetlib (nativa de python).
