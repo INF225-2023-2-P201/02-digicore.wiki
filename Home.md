@@ -7,8 +7,6 @@ Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desa
 - [Sprint 3](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-3)
 - [Sprint 4](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-4)
 - [Sprint 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5)
-- [Sprint 6](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-6)
-- [Sprint 7](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-7)
 
 ## Hitos
 
@@ -46,15 +44,15 @@ Esta es la Wiki de ***DigiCore***, donde se documentarán los avances en el desa
 - Se realizaron las correcciones en los puntos del Hito 4.
 - [Resultados Sprint 4](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-4#resultados)
 - [Sprint Backlog 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#backlog)
+- [Documentación API](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-6#documentación-api)
 
 ### Hito 6
 
-- Se realizaron las correcciones en los puntos del Hito 5: [Documentación API](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-6#documentación-api)
+- Se realizaron las correcciones en los puntos del Hito 5.
 - [Resultados Sprint 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#resultados)
-- [Retrospectiva del Proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-6#retrospectiva)
-- [Testings](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-6#testings)
+- [Retrospectiva del Proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Cierre-del-proyecto#retrospectiva)
+- [Testings](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Cierre-del-proyecto#testings)
 
 ### Hito 7
 
-- [Resumen del Proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-7)
-
+- [Resumen del Proyecto](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Cierre-del-proyecto#resumen-del-proyecto)
