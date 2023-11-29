@@ -1,6 +1,32 @@
 ## Documentación API
-
-## Retrospectiva
+### DigiCore_API
+#### Endpoints
+##### Obtener Configuraciones
+-URL: /api/
+-Método: GET
+-Descripción: Obtiene la lista de configuraciones de dispositivos.
+-Respuesta Exitosa:
+-Código: 200
+-Contenido:
+{
+  "message": "Success",
+  "settings": [
+    {
+      "id": 1,
+      "name": "PC1",
+      "ip_address": "192.168.1.1",
+      "vlan": 10,
+      "firewall": 101
+    },
+    {
+      "id": 2,
+      "name": "PC2",
+      "ip_address": "192.168.1.2",
+      "vlan": null,
+      "firewall": null
+    }
+  ]
+}
 
 ### ¿Qué se hizo bien durante el desarrollo del proyecto?
 
