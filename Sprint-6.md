@@ -40,35 +40,35 @@
   "message": "Success"
 }
 
-### Software utilizado para la red GNS3 V2.2.22: https://github.com/GNS3/gns3-gui/releases?page=4
+#### Software utilizado para la red GNS3 V2.2.22: https://github.com/GNS3/gns3-gui/releases?page=4
 
-### Libreria Telnetlib (nativa de python).
+#### Libreria Telnetlib (nativa de python).
 
 #### Configuracion basica para conectar la red a python:
 import telnetlib
 import time
 
-# Dirección IP y puerto telnet del dispositivo en GNS3
+#### Dirección IP y puerto telnet del dispositivo en GNS3
 HOST = "Direccion_IPValida"  # dirección IP de tu dispositivo en GNS3
 user123 = "nombre_usuario"
 password123 = "password"
-# TELNET AL HOST x.x.x.x
+#### TELNET AL HOST x.x.x.x
 tn123 = telnetlib.Telnet(HOST, timeout=10)
-# TELNET CREDENCIALES
+#### TELNET CREDENCIALES
 tn123.read_until(b"Username:", timeout=1)
 tn123.write(user123.encode("ascii") + b"\n")
 tn123.read_until(b"Password:", timeout=5)
 tn123.write(password123.encode("ascii") + b"\n")
-# COMANDOS
-#commands = ["Lista de comandos a usar"]
-# Ejecutar comandos de configuración
+### COMANDOS
+commands = ["Lista de comandos a usar"]
+#### Ejecutar comandos de configuración
 for command in commands:
     tn123.write(command)
     time.sleep(1)  # Espera breve entre comandos
 tn123.write(b"exit\n")
-# Ver salida
-#print(tn123.read_all().decode("ascii"))
-# Forzar cierre de sesión
+#### Ver salida
+print(tn123.read_all().decode("ascii"))
+#### Forzar cierre de sesión
 tn123.close()
 
 #### Configuracion del router y los hosts en gns3:
