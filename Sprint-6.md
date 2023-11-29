@@ -131,7 +131,8 @@ ip dhcp
 ```
 Pdt: En orden debe ser primero el pc1 luego el pc2 ....
 
-## Retrospectiva 
+
+## Documentación API
 
 ### ¿Qué se hizo bien durante el desarrollo del proyecto?
 
