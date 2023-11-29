@@ -2,7 +2,7 @@
 
 ### ¿Qué se hizo bien durante el desarrollo del proyecto?
 
-' Implementación Exitosa de Scrum: La adopción del framework Scrum facilitó la gestión eficiente del proyecto, se respetaron los sprints y se crearon tareas de manera realista, cosa que contribuyó al éxito en el cumplimiento de los objetivos.
+- Implementación Exitosa de Scrum: La adopción del framework Scrum facilitó la gestión eficiente del proyecto, se respetaron los sprints y se crearon tareas de manera realista, cosa que contribuyó al éxito en el cumplimiento de los objetivos.
 
 - Buena documentación: Se proporcionó un README completo que guía a través del proceso de configuración y ejecución del proyecto.
 
@@ -18,13 +18,20 @@
 
 - Elección de Biblioteca NLP: La selección de NLTK, puede no ser la mejor opción para el procesamiento de lenguaje natural en español. Se recomienda en futuros proyectos una investigación más detallada para elegir bibliotecas más adecuadas, como spaCy o BspNLP.
 
+**Recomendación:** 
+
 - Configuración manual del entorno: Aunque se proporcionan instrucciones detalladas, es una buena practica considerar el uso de herramientas de automatización (como Docker).
 
 ### ¿Qué se debería mantener en el equipo?
 
+- Implementación de Scrum como método de trabajo: Mantener la metodología Scrum, respetando los sprints y creando tareas de manera realista, fue esencial para una gestión eficiente y el éxito continuo del proyecto.
+
 - Buena comunicación: La comunicación en el equipo fue eficiente y dio frutos, por ende, se recomienda mantener esa práctica. Se hicieron reuniones regulares, se creo un canal de comunicación (Discord) y se mantuvo documentación constante.
 
-- Enfoque en la documentación: Si la documentación fue útil, asegúrate de seguir manteniéndola actualizada a medida que el proyecto evoluciona.
-Aprendizaje continuo: Si el equipo estuvo abierto a aprender nuevas tecnologías o enfoques, mantener esa mentalidad de aprendizaje continuo puede ser beneficioso para enfrentar futuros desafíos.
+- Enfoque en la documentación: La documentación fue útil, permitiendo a los miembros del equipo estar informados constantemente de cambios o implementaciones del proyecto.
+
 
 ## Testings
+
+Se invita a ver los resultados del sprint 5, que se enfoca en su mayoría en realizar testeos: [Resultados Sprint 5](https://github.com/INF225-2023-2-P201/02-digicore/wiki/Sprint-5#resultados)
+
